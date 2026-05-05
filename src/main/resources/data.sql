@@ -1,0 +1,5 @@
+INSERT INTO fish (name, species, habitat, description, image_url) VALUES ('Palamut', 'Sarda sarda', 'Karadeniz', 'Hizli yuzen bir balik turudur.', '');
+INSERT INTO fish (name, species, habitat, description, image_url) VALUES ('Levrek', 'Dicentrarchus labrax', 'Akdeniz', 'Beyaz etli lezzetli bir balik turudur.', '');
+INSERT INTO fish (name, species, habitat, description, image_url) VALUES ('Cipura', 'Sparus aurata', 'Akdeniz', 'Altin renkli benekleri ile taninan bir balik turudur.', '');
+INSERT INTO fish (name, species, habitat, description, image_url) VALUES ('Hamsi', 'Engraulis encrasicolus', 'Karadeniz', 'Kucuk ama besin degeri yuksek bir balik turudur.', '');
+INSERT INTO fish (name, species, habitat, description, image_url) VALUES ('Barbunya', 'Mullus surmuletus', 'Akdeniz', 'Kirmizi renkli dip baligi turudur.', '');
